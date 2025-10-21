@@ -1,4 +1,8 @@
-* look into what technologies we need to use to get the basic implementation of the chat interface.
-* come up with a basic wireframe.
-* watch this - https://www.youtube.com/watch?v=TywlS9iAZCM&t=29s
-* and this - https://www.youtube.com/watch?v=7T-HnTE6v64&t=3435s
+- [ ] look into what technologies we need to use to get the basic implementation of the chat interface.
+- [ ] come up with a basic wire-frame.
+- [ ] Write up a basic outline of the MVP.
+- [ ] Create a basic system architecture diagram.
+- [ ] Make documents for functional & non functional requirements.
+- [ ] Decide on a style guide.
+- [ ] Come up with an initial plan for workflow (branching strategy, testing strategy, deployment strategy, etc.)
+- [ ] Have a meeting and come up with the initial product backlog / user stories.
