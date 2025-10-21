@@ -4,8 +4,14 @@ Welcome to the ParsleyChat wiki!
 
 ## Some things to look into
 
-***
-From what i can tell, it seems like a good approach would be to treat all 'chats' as 'rooms' whether the room is only 2 users or a group of 3 or more users because then we don't have to create a separate service for direct messages and group chats. Also, when it comes to implementing the ai agent (after the mvp phase) are we going to treat it as an individual agent for the room, or will the agent be interacting with users individually in the room; by this I mean, will multiple people be able to send messages to the agent and the agent have the context of all messages being sent to it via the room id, or will the context of the agent be limited to the interactions with a specific user id? is there benefits and drawbacks of each? 
+### Architecture Decisions
+From what i can tell, it seems like a good approach would be to treat all 'chats' as 'rooms' whether the room is only 2 users or a group of 3 or more users because then we don't have to create a separate service for direct messages and group chats. Also, when it comes to implementing the ai agent (after the mvp phase) are we going to treat it as an individual agent for the room, or will the agent be interacting with users individually in the room; by this I mean, will multiple people be able to send messages to the agent and the agent have the context of all messages being sent to it via the room id, or will the context of the agent be limited to the interactions with a specific user id? is there benefits and drawbacks of each?
+
+#### Some articles I found on system design choices for chat applications:
+* [System Design: Chat Application](https://medium.com/@m.romaniiuk/system-design-chat-application-1d6fbf21b372)
+* [Design a Chat System](https://bytebytego.com/courses/system-design-interview/design-a-chat-system)
+* [Designing a Real Time Chat App](https://codefarm0.medium.com/designing-a-real-time-chat-app-whatsapp-slack-bf17912356d7)
+* [How Discord Handles Millions of Messages in Real Time](https://medium.com/@pikachuzombie2/how-discord-handles-millions-of-messages-in-real-time-and-doesnt-crash-2-2579820959e0)
 
 ***
 ### Tech Stack
