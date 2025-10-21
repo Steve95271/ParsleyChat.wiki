@@ -13,6 +13,10 @@ From what i can tell, it seems like a good approach would be to treat all 'chats
 * [Designing a Real Time Chat App](https://codefarm0.medium.com/designing-a-real-time-chat-app-whatsapp-slack-bf17912356d7)
 * [How Discord Handles Millions of Messages in Real Time](https://medium.com/@pikachuzombie2/how-discord-handles-millions-of-messages-in-real-time-and-doesnt-crash-2-2579820959e0)
 
+#### Video Content
+* [Spring boot & WebSockets: Build a Real-Time Chat App From Scratch](https://www.youtube.com/watch?v=TywlS9iAZCM)
+* [WebSocket Tutorial with Spring Boot | Build One On One Chat Application](https://www.youtube.com/watch?v=7T-HnTE6v64)
+
 ***
 ### Tech Stack
 * Spring Boot (Back-end) - everyone is okay with this I imagine.
