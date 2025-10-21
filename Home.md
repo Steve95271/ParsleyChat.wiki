@@ -17,6 +17,11 @@ From what i can tell, it seems like a good approach would be to treat all 'chats
 * [Spring boot & WebSockets: Build a Real-Time Chat App From Scratch](https://www.youtube.com/watch?v=TywlS9iAZCM)
 * [WebSocket Tutorial with Spring Boot | Build One On One Chat Application](https://www.youtube.com/watch?v=7T-HnTE6v64)
 
+#### Articles on using WebSockets:
+* [A Complete Guide to Using StompJS and SockJS in React](https://medium.com/front-end-world/a-complete-guide-to-using-stomp-js-and-sockjs-in-react-react-native-typescript-0d8bade60b48)
+* [Building a Real-time Messaging App with Spring Boot & WebSockets part 1](https://medium.com/@samuelgbenga972/building-a-real-time-messaging-app-with-spring-boot-websocket-stompjs-and-react-part-i-7f91813073e3)
+* [Building a Real-time Messaging App with Spring Boot & WebSockets part 2](https://medium.com/@samuelgbenga972/building-a-real-time-messaging-app-with-spring-boot-websocket-stompjs-and-react-part-ii-67ac5979c252)
+
 ***
 ### Tech Stack
 * Spring Boot (Back-end) - everyone is okay with this I imagine.
