@@ -22,6 +22,9 @@ From what i can tell, it seems like a good approach would be to treat all 'chats
 * [Building a Real-time Messaging App with Spring Boot & WebSockets part 1](https://medium.com/@samuelgbenga972/building-a-real-time-messaging-app-with-spring-boot-websocket-stompjs-and-react-part-i-7f91813073e3)
 * [Building a Real-time Messaging App with Spring Boot & WebSockets part 2](https://medium.com/@samuelgbenga972/building-a-real-time-messaging-app-with-spring-boot-websocket-stompjs-and-react-part-ii-67ac5979c252)
 
+#### Spring documentation
+* Really recomand read through this - [Spring WVC WebSockets](https://docs.spring.io/spring-framework/reference/web/websocket.html)
+
 ***
 ### Tech Stack
 * Spring Boot (Back-end) - everyone is okay with this I imagine.
