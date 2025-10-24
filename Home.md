@@ -2,6 +2,9 @@ Welcome to the ParsleyChat wiki!
 
 [Todo](todo)
 
+## Lucid App
+https://lucid.app/lucidchart/2d9b35ad-b21b-415d-996f-27a8d639f9b6/edit?invitationId=inv_6ba8c79d-e163-44ce-8dff-5eb2f1b30f18
+
 ## Some things to look into
 
 ### Architecture Decisions
